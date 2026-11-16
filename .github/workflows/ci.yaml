@@ -33,3 +33,4 @@ jobs:
       node-size: large
       pytest-model-option: '--juju-model'
       juju-model-name: 'testing'
+      juju-channels: '["3.6/stable", "4.0/stable"]'
