@@ -133,13 +133,10 @@ custom attribute mapping rules for a SAML Service Provider via `DELETE
 
 ### Requirement: List Service Providers Action
 
-The charm SHALL expose a `list-service-providers` Juju action with no
-parameters that returns all registered service providers and their
-entity-ids. The action SHALL read the provider list through the workload
-CLI command `identity-saml-provider service-provider list --format json`,
-executed with the database connection environment. The action SHALL set a
-`service-providers` result key that holds the provider list serialized as a
-JSON string, because Juju action results require flat string values.
+The charm SHALL expose a parameterless `list-service-providers` Juju action
+that reads registered providers via `identity-saml-provider service-provider
+list --format json` (with the database connection environment) and returns them
+in a `service-providers` JSON string result key.
 
 #### Scenario: Successful listing of registered service providers
 
