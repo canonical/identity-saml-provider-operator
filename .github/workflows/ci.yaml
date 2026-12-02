@@ -10,20 +10,18 @@ on:
       - "track/**"
     paths-ignore:
       - "terraform/**"
+      - "openspec/**"
   pull_request:
     branches:
       - "*"
     paths-ignore:
       - "terraform/**"
+      - "openspec/**"
 
 permissions:
   contents: read
 
 jobs:
-  openspec-check:
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: ./.github/workflows/openspec-check.yaml
-
   tests:
     name: CI
     uses: canonical/identity-team/.github/workflows/charm-pull-request.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
