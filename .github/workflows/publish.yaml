@@ -26,7 +26,7 @@ permissions:
 jobs:
   publish:
     name: Publish Charm
-    uses: canonical/identity-team/.github/workflows/charm-publish.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
+    uses: canonical/identity-team/.github/workflows/charm-publish.yaml@b44e36aba3614097100187e9a7dd680caeafd5dd # v1.21.0
     with:
       destination_channel: ${{ inputs.destination_channel}}
       source_branch: ${{ inputs.source_branch}}
