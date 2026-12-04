@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.1](https://github.com/canonical/identity-saml-provider-operator/compare/v1.3.0...v1.3.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ops to v3.10.0 ([d51d8a7](https://github.com/canonical/identity-saml-provider-operator/commit/d51d8a7704e0f62c3bae31116704d585e4085a6f))
+* **deps:** update dependency ops to v3.10.0 ([61b93e8](https://github.com/canonical/identity-saml-provider-operator/commit/61b93e8da9f9860f6b3caf3edf50a82bae5983d7))
+* **deps:** update dependency ops to v3.10.1 ([6495998](https://github.com/canonical/identity-saml-provider-operator/commit/64959988d6c3743a87ee53380b2cdcff10208f8b))
+* **deps:** update dependency ops to v3.10.1 ([e4b5eb3](https://github.com/canonical/identity-saml-provider-operator/commit/e4b5eb3aa54563f1c9791e0ce3823625b8cc43b6))
+* **openspec:** satisfy strict validation in service-provider-actions spec ([fe5bdaf](https://github.com/canonical/identity-saml-provider-operator/commit/fe5bdafe1920ebf4e699100cdbabd6ae9bc221db))
+
 ## [1.3.0](https://github.com/canonical/identity-saml-provider-operator/compare/v1.2.0...v1.3.0) (2026-11-18)
 
 
