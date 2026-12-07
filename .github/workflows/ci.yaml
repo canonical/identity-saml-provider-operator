@@ -8,15 +8,9 @@ on:
       - "main"
       - "release-**"
       - "track/**"
-    paths-ignore:
-      - "terraform/**"
-      - "openspec/**"
   pull_request:
     branches:
       - "*"
-    paths-ignore:
-      - "terraform/**"
-      - "openspec/**"
 
 permissions:
   contents: read
@@ -33,3 +27,5 @@ jobs:
       node-size: large
       pytest-model-option: '--juju-model'
       juju-model-name: 'testing'
+      juju-channels: '["3.6/stable", "4.0/stable"]'
+      filters: '["**", "!openspec/**", "!terraform/**"]'
