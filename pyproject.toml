@@ -12,7 +12,7 @@ dependencies = [
     "cosl>=0.0.26",
     "Jinja2==3.1.6",
     "jsonschema",
-    "lightkube==1.0.2",
+    "lightkube==1.0.3",
     "ops==3.10.1",
     "pydantic>=2.0,<3.0",
 ]
